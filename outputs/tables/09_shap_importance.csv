@@ -1,0 +1,14 @@
+﻿,mean_abs_shap
+FPG,1.0463
+Age,0.7274
+BMI,0.3566
+ALT,0.2072
+Triglycerides,0.1947
+SBP,0.0946
+HDL,0.0599
+Total cholesterol,0.0593
+Former smoker,0.059
+Current smoker,0.0354
+AST,0.0227
+Male sex,0.0192
+DBP,0.0141

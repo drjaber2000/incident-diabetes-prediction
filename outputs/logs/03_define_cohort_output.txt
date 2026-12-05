@@ -1,0 +1,25 @@
+
+China: participant flow
+  Start (raw file)                           211,833
+  - Baseline FPG >= 7.0 (diabetic)                 0  -> 211,833
+  - Missing outcome or follow-up                   0  -> 211,833
+  - Follow-up time <= 0                            0  -> 211,833
+
+Japan: participant flow
+  Start (raw file)                            15,464
+  - Baseline FPG >= 7.0 (diabetic)                 0  -> 15,464
+  - Baseline HbA1c >= 6.5% (diabetic)              0  -> 15,464
+  - Missing outcome or follow-up                   0  -> 15,464
+  - Follow-up time <= 0                            0  -> 15,464
+
+Final cohorts:
+  China  n=211,833  events=4,174 (2.0%)  median follow-up=3.0 y  incidence=6.3 per 1,000 person-years  male=55%
+  Japan  n= 15,464  events=  373 (2.4%)  median follow-up=5.4 y  incidence=4.0 per 1,000 person-years  male=55%
+
+China columns: ['id', 'age', 'site', 'height', 'weight', 'bmi', 'sbp', 'dbp', 'fpg', 'tc', 'tg', 'hdl', 'ldl', 'alt', 'ast', 'bun', 'creatinine', 'event', 'time_years', 'family_hx', 'sex', 'current_smoker', 'former_smoker', 'current_drinker', 'cohort']
+Japan columns: ['id', 'sex', 'age', 'alcohol_g_wk', 'fatty_liver', 'bmi', 'waist', 'alt', 'ast', 'weight', 'exercise', 'ggt', 'hdl', 'tc', 'tg', 'hba1c', 'alcohol_cat', 'fpg', 'sbp', 'dbp', 'event', 'current_smoker', 'former_smoker', 'current_drinker', 'time_years', 'cohort']
+
+Shared predictors: ['age', 'alt', 'ast', 'bmi', 'current_drinker', 'current_smoker', 'dbp', 'former_smoker', 'fpg', 'hdl', 'sbp', 'sex', 'tc', 'tg', 'weight']
+
+Saved: <project>/data\processed\china_cohort.csv
+       <project>/data\processed\japan_cohort.csv

@@ -1,0 +1,263 @@
+==========================================================================================
+China (development) -> china_rich_healthcare_2018.xlsx
+==========================================================================================
+Sheets: ['RC']
+
+Shape: 211,833 rows x 25 columns
+
+Columns and data types:
+id                                                                      int64
+Age (y)                                                                 int64
+Gender(1, male; 2, female)                                              int64
+site                                                                    int64
+height(cm)                                                            float64
+weight(kg)                                                            float64
+BMI(kg/m2)                                                            float64
+SBP(mmHg)                                                             float64
+DBP(mmHg)                                                             float64
+FPG (mmol/L)                                                          float64
+Cholesterol(mmol/L)                                                   float64
+Triglyceride(mmol/L)                                                  float64
+HDL-c(mmol/L)                                                         float64
+LDL(mmol/L)                                                           float64
+ALT(U/L)                                                              float64
+AST(U/L)                                                              float64
+BUN(mmol/L)                                                           float64
+CCR(umol/L)                                                           float64
+FPG of final visit(mmol/L)                                            float64
+Diabetes diagnosed during followup（1,Yes）                             float64
+censor of diabetes at followup(1, Yes; 0, No)                           int64
+year of followup                                                      float64
+smoking status(1,current smoker;2, ever smoker;3,never smoker)        float64
+drinking status(1,current drinker;2, ever drinker;3,never drinker)    float64
+family histroy of diabetes(1,Yes;0,No)                                  int64
+
+First 5 rows:
+   id  Age (y)  Gender(1, male; 2, female)  site  height(cm)  weight(kg)  BMI(kg/m2)  SBP(mmHg)  DBP(mmHg)  FPG (mmol/L)  Cholesterol(mmol/L)  Triglyceride(mmol/L)  HDL-c(mmol/L)  LDL(mmol/L)  \
+0   1       43                           2    16       166.4        53.5        19.3       96.0       57.0          4.99                 5.13                  0.78            NaN          NaN   
+1   2       34                           1     2       169.0        57.0        20.0      124.0       69.0          3.51                 4.61                  1.75           1.09         3.13   
+2   3       32                           2     2       157.0        51.0        20.7       98.0       68.0          4.25                 4.73                  0.47            NaN          NaN   
+3  11       59                           1     2       165.0        63.0        23.1      136.0       73.0          5.70                 4.50                  0.75           1.53         2.80   
+4  14       30                           2     9       163.5        48.5        18.1      107.0       76.0          4.42                 3.48                  0.52           1.55         1.43   
+
+   ALT(U/L)  AST(U/L)  BUN(mmol/L)  CCR(umol/L)  FPG of final visit(mmol/L)  Diabetes diagnosed during followup（1,Yes）  censor of diabetes at followup(1, Yes; 0, No)  year of followup  \
+0      10.0       NaN         3.08         50.3                        4.97                                        NaN                                              0          2.151951   
+1      29.1       NaN         6.13         83.7                        5.50                                        NaN                                              0          3.969884   
+2       6.9      19.5         4.45         42.8                        4.90                                        NaN                                              0          3.939767   
+3      15.0       NaN         5.76         62.6                        5.50                                        NaN                                              0          2.184805   
+4      12.0      19.9         2.51         48.9                        4.82                                        NaN                                              0          2.026010   
+
+   smoking status(1,current smoker;2, ever smoker;3,never smoker)  drinking status(1,current drinker;2, ever drinker;3,never drinker)  family histroy of diabetes(1,Yes;0,No)  
+0                                                3.0                                                             3.0                                                        1  
+1                                                NaN                                                             NaN                                                        0  
+2                                                NaN                                                             NaN                                                        0  
+3                                                3.0                                                             3.0                                                        0  
+4                                                NaN                                                             NaN                                                        0  
+
+Missing values:
+                                                                    n_missing  pct_missing
+id                                                                          0          0.0
+Age (y)                                                                     0          0.0
+Gender(1, male; 2, female)                                                  0          0.0
+site                                                                        0          0.0
+height(cm)                                                                  2          0.0
+weight(kg)                                                                  0          0.0
+BMI(kg/m2)                                                                  0          0.0
+SBP(mmHg)                                                                  23          0.0
+DBP(mmHg)                                                                  24          0.0
+FPG (mmol/L)                                                                0          0.0
+Cholesterol(mmol/L)                                                      4854          2.3
+Triglyceride(mmol/L)                                                     4887          2.3
+HDL-c(mmol/L)                                                           94562         44.6
+LDL(mmol/L)                                                             93421         44.1
+ALT(U/L)                                                                 1782          0.8
+AST(U/L)                                                               123290         58.2
+BUN(mmol/L)                                                             21551         10.2
+CCR(umol/L)                                                             11175          5.3
+FPG of final visit(mmol/L)                                                 19          0.0
+Diabetes diagnosed during followup（1,Yes）                              210529         99.4
+censor of diabetes at followup(1, Yes; 0, No)                               0          0.0
+year of followup                                                            0          0.0
+smoking status(1,current smoker;2, ever smoker;3,never smoker)         151603         71.6
+drinking status(1,current drinker;2, ever drinker;3,never drinker)     151603         71.6
+family histroy of diabetes(1,Yes;0,No)                                      0          0.0
+
+Numeric summary:
+                                                                       count       mean        std     min        25%        50%        75%        max
+id                                                                  211833.0  343114.28  197768.16    1.00  171837.00  343120.00  514482.00  685286.00
+Age (y)                                                             211833.0      42.10      12.65   20.00      32.00      39.00      50.00      99.00
+Gender(1, male; 2, female)                                          211833.0       1.45       0.50    1.00       1.00       1.00       2.00       2.00
+site                                                                211833.0       5.85       3.07    0.00       3.00       5.00       8.00      16.00
+height(cm)                                                          211831.0     166.43       8.33  106.50     160.00     166.40     172.50     198.50
+weight(kg)                                                          211833.0      64.68      12.22   32.00      55.20      63.50      72.80     157.00
+BMI(kg/m2)                                                          211833.0      23.24       3.34   15.00      20.80      23.00      25.38      52.70
+SBP(mmHg)                                                           211810.0     119.06      16.38   59.00     107.00     118.00     129.00     222.00
+DBP(mmHg)                                                           211809.0      74.18      10.81   38.00      66.00      73.00      81.00     164.00
+FPG (mmol/L)                                                        211833.0       4.92       0.61    0.59       4.53       4.90       5.30       6.99
+Cholesterol(mmol/L)                                                 206979.0       4.71       0.90    0.02       4.08       4.62       5.23      17.84
+Triglyceride(mmol/L)                                                206946.0       1.34       1.03    0.00       0.73       1.07       1.61      32.64
+HDL-c(mmol/L)                                                       117271.0       1.37       0.31    0.00       1.16       1.35       1.56      10.40
+LDL(mmol/L)                                                         118412.0       2.77       0.68    0.00       2.29       2.70       3.16      10.07
+ALT(U/L)                                                            210051.0      23.95      22.13    0.00      13.00      18.00      27.50    1508.40
+AST(U/L)                                                             88543.0      24.08      12.36    0.00      18.60      22.00      26.70    1026.20
+BUN(mmol/L)                                                         190282.0       4.66       1.19    0.10       3.81       4.53       5.37      29.40
+CCR(umol/L)                                                         200658.0      70.07      15.80   13.00      58.00      69.30      80.90    1116.60
+FPG of final visit(mmol/L)                                          211814.0       5.13       0.69    3.10       4.73       5.06       5.40      29.70
+Diabetes diagnosed during followup（1,Yes）                             1304.0       1.00       0.00    1.00       1.00       1.00       1.00       1.00
+censor of diabetes at followup(1, Yes; 0, No)                       211833.0       0.02       0.14    0.00       0.00       0.00       0.00       1.00
+year of followup                                                    211833.0       3.12       0.94    2.00       2.16       2.99       3.95       7.56
+smoking status(1,current smoker;2, ever smoker;3,never smoker)       60230.0       2.56       0.80    1.00       3.00       3.00       3.00       3.00
+drinking status(1,current drinker;2, ever drinker;3,never drinker)   60230.0       2.81       0.45    1.00       3.00       3.00       3.00       3.00
+family histroy of diabetes(1,Yes;0,No)                              211833.0       0.02       0.14    0.00       0.00       0.00       0.00       1.00
+
+==========================================================================================
+Japan (validation) -> japan_nagala_2018.xlsx
+==========================================================================================
+Sheets: ['Sheet 1']
+
+Shape: 15,464 rows x 31 columns
+
+Columns and data types:
+Patient Number                                                         int64
+Sex, 1:Men, 2:Women                                                    int64
+Baseline Age, yrs                                                      int64
+Baseline Ethanol consumption g/wk                                    float64
+Baseline Fatty liver 0/1                                               int64
+Baseline BMI, kg/m2                                                  float64
+Baseline Waist circumference(WC), cm                                 float64
+Baseline WC≥90 in Men, ≥80 in Women 0/1                                int64
+Baseline BMI≥25 0/1                                                    int64
+Obesity phenotype 1-8                                                  int64
+Follow up duration, days                                               int64
+Baseline ALT, IU/L                                                     int64
+Baseline AST, IU/L                                                     int64
+Baseline Body Weight, kg                                             float64
+Baseline Habit of exercise 0/1                                         int64
+Baseline GGT, IU/L                                                     int64
+Baseline HDL-cholesterol, mg/dL                                      float64
+Baseline HDL-cholesterol, mmol/L                                     float64
+Baseline Total Cholesterol, mg/dL                                      int64
+Baseline Total Cholesterol, mmol/L                                   float64
+Baseline Triglycerides, mg/dL                                          int64
+Baseline Triglycerides, mmol/L                                       float64
+Baseline HbA1c, %                                                    float64
+Baseline HbA1c, mmol/mol                                             float64
+Baseline Alcohol consumption, non:1, light:2, moderate:3, heavy:4      int64
+Baseline Smoking status, 1:never, 2:past, 3:current                    int64
+Baseline Fasting plasma glucose, mg/dl                                 int64
+Baseline Fasting plasma glucose, mmol/L                              float64
+Baseline Systolic blood pressure, mmHg                               float64
+Baseline Diastolic blood pressure, mmHg                              float64
+Incident DM 0/1                                                        int64
+
+First 5 rows:
+   Patient Number  Sex, 1:Men, 2:Women  Baseline Age, yrs  Baseline Ethanol consumption g/wk  Baseline Fatty liver 0/1  Baseline BMI, kg/m2  Baseline Waist circumference(WC), cm  \
+0           17246                    1                 40                              252.0                         0            19.995799                                  36.9   
+1            9492                    1                 38                              168.0                         0            20.330706                                  48.5   
+2            8793                    1                 35                               18.0                         0            15.577387                                  57.3   
+3            5616                    1                 45                                0.0                         0            14.306504                                  59.0   
+4           20598                    1                 41                              126.0                         0            15.356407                                  59.5   
+
+   Baseline WC≥90 in Men, ≥80 in Women 0/1  Baseline BMI≥25 0/1  Obesity phenotype 1-8  Follow up duration, days  Baseline ALT, IU/L  Baseline AST, IU/L  Baseline Body Weight, kg  \
+0                                        0                    0                      1                       266                  20                  30                      59.5   
+1                                        0                    0                      1                       698                  15                  11                      61.2   
+2                                        0                    0                      1                      4304                   7                  10                      43.6   
+3                                        0                    0                      1                      4039                  21                  24                      41.2   
+4                                        0                    0                      1                       362                  11                  10                      46.6   
+
+   Baseline Habit of exercise 0/1  Baseline GGT, IU/L  Baseline HDL-cholesterol, mg/dL  Baseline HDL-cholesterol, mmol/L  Baseline Total Cholesterol, mg/dL  Baseline Total Cholesterol, mmol/L  \
+0                               1                  22                             60.0                          1.551600                                203                             5.24958   
+1                               0                  30                             64.4                          1.665384                                211                             5.45646   
+2                               0                  19                             69.9                          1.807614                                189                             4.88754   
+3                               0                  13                             57.9                          1.497294                                179                             4.62894   
+4                               0                  15                             60.0                          1.551600                                187                             4.83582   
+
+   Baseline Triglycerides, mg/dL  Baseline Triglycerides, mmol/L  Baseline HbA1c, %  Baseline HbA1c, mmol/mol  Baseline Alcohol consumption, non:1, light:2, moderate:3, heavy:4  \
+0                             56                         0.63224                5.6                    37.708                                                  3                   
+1                             66                         0.74514                4.9                    30.057                                                  3                   
+2                             66                         0.74514                4.7                    27.871                                                  1                   
+3                             33                         0.37257                4.9                    30.057                                                  1                   
+4                             78                         0.88062                5.4                    35.522                                                  2                   
+
+   Baseline Smoking status, 1:never, 2:past, 3:current  Baseline Fasting plasma glucose, mg/dl  Baseline Fasting plasma glucose, mmol/L  Baseline Systolic blood pressure, mmHg  \
+0                                                  2                                        99                                  5.49549                                   116.5   
+1                                                  3                                       106                                  5.88406                                   114.0   
+2                                                  1                                        99                                  5.49549                                   106.0   
+3                                                  1                                        89                                  4.94039                                    91.0   
+4                                                  2                                       102                                  5.66202                                    99.0   
+
+   Baseline Diastolic blood pressure, mmHg  Incident DM 0/1  
+0                                     76.0                0  
+1                                     70.5                0  
+2                                     64.0                0  
+3                                     57.5                0  
+4                                     67.0                0  
+
+Missing values:
+                                                                   n_missing  pct_missing
+Patient Number                                                             0          0.0
+Sex, 1:Men, 2:Women                                                        0          0.0
+Baseline Age, yrs                                                          0          0.0
+Baseline Ethanol consumption g/wk                                          0          0.0
+Baseline Fatty liver 0/1                                                   0          0.0
+Baseline BMI, kg/m2                                                        0          0.0
+Baseline Waist circumference(WC), cm                                       0          0.0
+Baseline WC≥90 in Men, ≥80 in Women 0/1                                    0          0.0
+Baseline BMI≥25 0/1                                                        0          0.0
+Obesity phenotype 1-8                                                      0          0.0
+Follow up duration, days                                                   0          0.0
+Baseline ALT, IU/L                                                         0          0.0
+Baseline AST, IU/L                                                         0          0.0
+Baseline Body Weight, kg                                                   0          0.0
+Baseline Habit of exercise 0/1                                             0          0.0
+Baseline GGT, IU/L                                                         0          0.0
+Baseline HDL-cholesterol, mg/dL                                           11          0.1
+Baseline HDL-cholesterol, mmol/L                                           0          0.0
+Baseline Total Cholesterol, mg/dL                                          0          0.0
+Baseline Total Cholesterol, mmol/L                                         0          0.0
+Baseline Triglycerides, mg/dL                                              0          0.0
+Baseline Triglycerides, mmol/L                                             0          0.0
+Baseline HbA1c, %                                                          0          0.0
+Baseline HbA1c, mmol/mol                                                   0          0.0
+Baseline Alcohol consumption, non:1, light:2, moderate:3, heavy:4          0          0.0
+Baseline Smoking status, 1:never, 2:past, 3:current                        0          0.0
+Baseline Fasting plasma glucose, mg/dl                                     0          0.0
+Baseline Fasting plasma glucose, mmol/L                                    0          0.0
+Baseline Systolic blood pressure, mmHg                                     0          0.0
+Baseline Diastolic blood pressure, mmHg                                    0          0.0
+Incident DM 0/1                                                            0          0.0
+
+Numeric summary:
+                                                                     count      mean      std     min      25%       50%       75%       max
+Patient Number                                                     15464.0  10634.97  5931.62    1.00  5612.25  10680.50  15676.25  20944.00
+Sex, 1:Men, 2:Women                                                15464.0      0.55     0.50    0.00     0.00      1.00      1.00      1.00
+Baseline Age, yrs                                                  15464.0     43.71     8.90   18.00    37.00     42.00     50.00     79.00
+Baseline Ethanol consumption g/wk                                  15464.0     47.76    82.34    0.00     0.00      1.00     60.50    413.00
+Baseline Fatty liver 0/1                                           15464.0      0.18     0.38    0.00     0.00      0.00      0.00      1.00
+Baseline BMI, kg/m2                                                15464.0     22.12     3.13   13.77    19.89     21.79     23.92     49.92
+Baseline Waist circumference(WC), cm                               15464.0     76.47     9.11   36.90    70.00     76.00     82.50    130.00
+Baseline WC≥90 in Men, ≥80 in Women 0/1                            15464.0      0.13     0.34    0.00     0.00      0.00      0.00      1.00
+Baseline BMI≥25 0/1                                                15464.0      0.16     0.37    0.00     0.00      0.00      0.00      1.00
+Obesity phenotype 1-8                                              15464.0      8.52    25.75    0.00     0.00      1.00      2.00    111.00
+Follow up duration, days                                           15464.0   2207.82  1379.72  164.00   986.75   1967.00   3425.25   4732.00
+Baseline ALT, IU/L                                                 15464.0     19.99    14.34    2.00    13.00     17.00     23.00    856.00
+Baseline AST, IU/L                                                 15464.0     18.40     8.64    3.00    14.00     17.00     21.00    590.00
+Baseline Body Weight, kg                                           15464.0     60.64    11.62   32.30    51.80     59.70     68.20    150.80
+Baseline Habit of exercise 0/1                                     15464.0      0.18     0.38    0.00     0.00      0.00      0.00      1.00
+Baseline GGT, IU/L                                                 15464.0     20.31    18.14    3.00    11.00     15.00     22.00    399.00
+Baseline HDL-cholesterol, mg/dL                                    15453.0     56.54    15.57   16.70    45.00     54.60     66.00    173.60
+Baseline HDL-cholesterol, mmol/L                                   15464.0      1.46     0.40    0.00     1.16      1.41      1.71      4.49
+Baseline Total Cholesterol, mg/dL                                  15464.0    198.20    33.41   99.00   174.00    196.00    219.00    475.00
+Baseline Total Cholesterol, mmol/L                                 15464.0      5.13     0.86    2.56     4.50      5.07      5.66     12.28
+Baseline Triglycerides, mg/dL                                      15464.0     80.79    58.05    6.00    44.00     65.00     99.00    910.00
+Baseline Triglycerides, mmol/L                                     15464.0      0.91     0.66    0.07     0.50      0.73      1.12     10.27
+Baseline HbA1c, %                                                  15464.0      5.17     0.32    3.70     5.00      5.20      5.40      6.40
+Baseline HbA1c, mmol/mol                                           15464.0     33.03     3.52   16.94    31.15     33.34     35.52     46.45
+Baseline Alcohol consumption, non:1, light:2, moderate:3, heavy:4  15464.0      1.39     0.79    1.00     1.00      1.00      1.00      4.00
+Baseline Smoking status, 1:never, 2:past, 3:current                15464.0      1.64     0.82    1.00     1.00      1.00      2.00      3.00
+Baseline Fasting plasma glucose, mg/dl                             15464.0     92.97     7.44   51.00    88.00     93.00     98.00    109.00
+Baseline Fasting plasma glucose, mmol/L                            15464.0      5.16     0.41    2.83     4.88      5.16      5.44      6.05
+Baseline Systolic blood pressure, mmHg                             15464.0    114.50    14.97   71.00   103.50    113.00    124.00    251.00
+Baseline Diastolic blood pressure, mmHg                            15464.0     71.58    10.50   39.00    64.00     71.00     78.00    156.00
+Incident DM 0/1                                                    15464.0      0.02     0.15    0.00     0.00      0.00      0.00      1.00
+

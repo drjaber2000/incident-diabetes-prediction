@@ -1,0 +1,2 @@
+[OK] china_rich_healthcare_2018.xlsx verified (SHA-256 matches)
+[OK] japan_nagala_2018.xlsx verified (SHA-256 matches)

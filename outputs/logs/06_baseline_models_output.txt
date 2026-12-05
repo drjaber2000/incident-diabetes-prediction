@@ -1,0 +1,28 @@
+Odds ratios (logistic) and hazard ratios (Cox), training set, n = 148,283
+  Age (per 10 y)                     OR 1.61 (1.55-1.67)   HR 1.52 (1.46-1.57)   p=<0.001
+  Male sex                           OR 0.91 (0.81-1.02)   HR 0.98 (0.88-1.10)   p=0.769
+  BMI (per 1 kg/m²)                  OR 1.10 (1.08-1.11)   HR 1.09 (1.08-1.10)   p=<0.001
+  SBP (per 10 mmHg)                  OR 1.00 (0.97-1.03)   HR 1.02 (0.99-1.05)   p=0.155
+  DBP (per 10 mmHg)                  OR 1.08 (1.03-1.13)   HR 1.04 (1.00-1.08)   p=0.078
+  FPG (per 1 mmol/L)                 OR 8.23 (7.68-8.82)   HR 6.63 (6.25-7.02)   p=<0.001
+  Total cholesterol (per 1 mmol/L)   OR 0.89 (0.84-0.94)   HR 0.76 (0.72-0.80)   p=<0.001
+  Triglycerides (per doubling)       OR 1.22 (1.14-1.30)   HR 1.44 (1.36-1.52)   p=<0.001
+  HDL (per 1 mmol/L)                 OR 0.99 (0.77-1.26)   HR 3.57 (2.85-4.47)   p=<0.001
+  ALT (per doubling)                 OR 1.83 (1.61-2.09)   HR 2.32 (2.04-2.63)   p=<0.001
+  AST (per doubling)                 OR 0.65 (0.50-0.83)   HR 0.30 (0.23-0.38)   p=<0.001
+  Current smoker                     OR 1.12 (0.90-1.39)   HR 0.68 (0.55-0.83)   p=<0.001
+  Former smoker                      OR 1.45 (1.03-2.05)   HR 0.62 (0.45-0.85)   p=0.003
+
+3-year risk, training set: mean predicted 1.20%  vs  observed (Kaplan-Meier) 1.17%
+  fold 1: logistic AUC 0.907 | Cox AUC 0.900 | Cox C 0.908
+  fold 2: logistic AUC 0.915 | Cox AUC 0.913 | Cox C 0.932
+  fold 3: logistic AUC 0.905 | Cox AUC 0.901 | Cox C 0.921
+  fold 4: logistic AUC 0.902 | Cox AUC 0.898 | Cox C 0.911
+  fold 5: logistic AUC 0.901 | Cox AUC 0.898 | Cox C 0.912
+
+5-fold CV (mean ± SD):
+  logistic_AUC     0.906 ± 0.006
+  cox_AUC_3y_risk  0.902 ± 0.006
+  cox_C_index      0.917 ± 0.010
+
+Saved outputs/models/baseline_models.joblib, tables/06_*.csv, figures/06_cox_forest_plot.png

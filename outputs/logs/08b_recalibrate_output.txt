@@ -1,0 +1,18 @@
+Training set observed 3-year risk (Kaplan-Meier): 1.173%
+  Logistic  mean OOF risk 1.971% -> delta -0.620 on logit scale (odds x 0.54) -> new mean 1.173%
+  XGBoost   mean OOF risk 1.969% -> delta -0.627 on logit scale (odds x 0.53) -> new mean 1.173%
+
+Test set calibration at 3 years (observed KM 1.20%):
+  Logistic          mean pred 2.00%  O/E 0.60  slope 0.97  top decile 14.2% -> observed 9.8%
+  Logistic (recal)  mean pred 1.19%  O/E 1.01  slope 0.97  top decile 8.8% -> observed 9.8%
+  Cox               mean pred 1.22%  O/E 0.99  slope 1.05  top decile 8.3% -> observed 9.9%
+  XGBoost           mean pred 1.99%  O/E 0.60  slope 0.96  top decile 14.6% -> observed 9.7%
+  XGBoost (recal)   mean pred 1.19%  O/E 1.01  slope 0.96  top decile 9.0% -> observed 9.7%
+
+Net benefit per 100 (recalibrated):
+  threshold   2%: Logistic (recal)  0.79  Cox  0.81  XGBoost (recal)  0.78
+  threshold   5%: Logistic (recal)  0.56  Cox  0.58  XGBoost (recal)  0.56
+  threshold  10%: Logistic (recal)  0.33  Cox  0.35  XGBoost (recal)  0.34
+  threshold  20%: Logistic (recal)  0.08  Cox  0.10  XGBoost (recal)  0.12
+
+Saved models/recalibration_3y.json, tables/08b_*.csv, figures/08b_calibration_recalibrated.png

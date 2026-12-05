@@ -1,0 +1,52 @@
+Additivity check (max |difference|): 9.06e-06
+
+Mean |SHAP| (log-odds):
+FPG                  1.046
+Age                  0.727
+BMI                  0.357
+ALT                  0.207
+Triglycerides        0.195
+SBP                  0.095
+HDL                  0.060
+Total cholesterol    0.059
+Former smoker        0.059
+Current smoker       0.035
+AST                  0.023
+Male sex             0.019
+DBP                  0.014
+
+Top interactions (mean |SHAP interaction|):
+Age  FPG                  0.0432
+     BMI                  0.0384
+BMI  FPG                  0.0339
+Age  Triglycerides        0.0318
+     ALT                  0.0307
+FPG  ALT                  0.0229
+Age  Total cholesterol    0.0206
+     HDL                  0.0172
+
+BMI SHAP slope per 1 kg/m²: age < 45 0.110  |  age ≥ 45 0.105
+
+High-risk patient: 3-y risk 35.0%, outcome 1
+   FPG                =    6.82 mmol/L  SHAP +3.33
+   Age                =   64.00 y       SHAP +0.67
+   ALT                =   13.80 U/L     SHAP -0.24
+   BMI                =   22.20 kg/m²   SHAP -0.22
+   Total cholesterol  =    3.58 mmol/L  SHAP +0.17
+
+Typical-risk patient: 3-y risk 0.2%, outcome 0
+   FPG                =    4.34 mmol/L  SHAP -1.26
+   BMI                =   19.10 kg/m²   SHAP -0.55
+   SBP                =   93.00 mmHg    SHAP +0.43
+   Age                =   46.00 y       SHAP -0.19
+   ALT                =   13.90 U/L     SHAP -0.18
+
+Former-smoker feature: SHAP by observed vs imputed status
+                      n  mean_value  mean_shap  mean_abs_shap
+status                                                       
+imputed           45493       0.041      0.013          0.057
+observed current   3656       0.000     -0.063          0.063
+observed former     779       1.000      0.163          0.163
+observed never    13622       0.000     -0.060          0.060
+
+Saved figures/09_*.png and tables/09_*.csv

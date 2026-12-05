@@ -1,0 +1,8 @@
+# Weekly automatic check of Python dependencies for security updates
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

@@ -1,0 +1,4 @@
+model,mean_predicted_3y,observed_KM_3y,O/E,calibration_slope
+Logistic,0.02,0.012,0.6022,0.9663
+Cox,0.0122,0.012,0.9902,1.0511
+XGBoost,0.0199,0.012,0.6038,0.9648

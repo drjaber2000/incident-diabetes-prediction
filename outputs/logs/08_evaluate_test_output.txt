@@ -1,0 +1,31 @@
+DISCRIMINATION on the locked China test set
+
+  All test (FPG < 7.0): n=63,550, events=1,252
+    Logistic  AUC 0.901 (0.892-0.910)   C-index 0.919
+    Cox       AUC 0.897 (0.888-0.906)   C-index 0.919
+    XGBoost   AUC 0.909 (0.901-0.917)   C-index 0.920
+    XGBoost - Logistic AUC difference: +0.008 (+0.004 to +0.012)
+
+  Sensitivity: FPG < 6.1: n=61,373, events=686
+    Logistic  AUC 0.847 (0.834-0.861)   C-index 0.872
+    Cox       AUC 0.840 (0.826-0.854)   C-index 0.872
+    XGBoost   AUC 0.861 (0.848-0.873)   C-index 0.873
+    XGBoost - Logistic AUC difference: +0.014 (+0.007 to +0.021)
+
+CALIBRATION (3-year horizon)
+  Logistic  mean predicted 2.00%  observed (KM) 1.20%  O/E 0.60  slope 0.97
+  Cox       mean predicted 1.22%  observed (KM) 1.20%  O/E 0.99  slope 1.05
+  XGBoost   mean predicted 1.99%  observed (KM) 1.20%  O/E 0.60  slope 0.96
+
+  Top decile (highest-risk 10%): predicted vs observed
+    Logistic  predicted 14.2%  observed 9.8%
+    Cox       predicted 8.3%  observed 9.9%
+    XGBoost   predicted 14.6%  observed 9.7%
+
+DECISION CURVE (net benefit per 100 people) at selected thresholds:
+  threshold   2%: Logistic  0.76  Cox  0.81  XGBoost  0.75  Treat all -0.81
+  threshold   5%: Logistic  0.53  Cox  0.58  XGBoost  0.52  Treat all -4.00
+  threshold  10%: Logistic  0.33  Cox  0.35  XGBoost  0.35  Treat all -9.77
+  threshold  20%: Logistic  0.09  Cox  0.10  XGBoost  0.08  Treat all -23.49
+
+Saved tables/08_*.csv, figures/08_calibration_test.png, figures/08_decision_curve_test.png

@@ -1,0 +1,13 @@
+# Python 3.12 — exact versions used for all published results (2026-12-05)
+# Audited with pip-audit on 2026-12-05: no known vulnerabilities.
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+lifelines==0.30.0
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+defusedxml==0.7.1   # makes openpyxl parse Excel XML safely (blocks XML bomb / entity attacks)

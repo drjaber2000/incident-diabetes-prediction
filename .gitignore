@@ -1,0 +1,36 @@
+# --- Data: never committed (download with notebooks/00_download_data.py) ---
+data/
+*.xlsx
+*.xls
+
+# --- Row-level outputs and pickle intermediates (local only) ---
+outputs/models/
+*.joblib
+*.pkl
+*.pickle
+outputs/tables/*predictions*.csv
+
+# --- Unpublished manuscript / pitch drafts (kept in the private archive) ---
+manuscript/
+pitch/
+*.docx
+*.pptx
+
+# --- Python / OS / editor ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Secrets (never) ---
+.env
+*.env
+*.pem
+*.key
+credentials*.json

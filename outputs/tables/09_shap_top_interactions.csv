@@ -1,0 +1,9 @@
+﻿,,mean_abs_interaction
+Age,FPG,0.0432
+Age,BMI,0.0384
+BMI,FPG,0.0339
+Age,Triglycerides,0.0318
+Age,ALT,0.0307
+FPG,ALT,0.0229
+Age,Total cholesterol,0.0206
+Age,HDL,0.0172

@@ -1,0 +1,51 @@
+{
+  "model": "XGBoost (depth 3, eta 0.03, 359 trees); risk_3y = expit(margin + delta)",
+  "features": [
+    "age_10",
+    "sex",
+    "bmi",
+    "sbp_10",
+    "dbp_10",
+    "fpg",
+    "tc",
+    "tg_log2",
+    "hdl",
+    "alt_log2",
+    "ast_log2",
+    "current_smoker",
+    "former_smoker"
+  ],
+  "delta": -0.6269670616418173,
+  "settings": {
+    "params": {
+      "objective": "binary:logistic",
+      "eval_metric": [
+        "auc",
+        "logloss"
+      ],
+      "tree_method": "hist",
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 5,
+      "seed": 42,
+      "max_depth": 3,
+      "eta": 0.03
+    },
+    "n_trees": 359,
+    "features": [
+      "age_10",
+      "sex",
+      "bmi",
+      "sbp_10",
+      "dbp_10",
+      "fpg",
+      "tc",
+      "tg_log2",
+      "hdl",
+      "alt_log2",
+      "ast_log2",
+      "current_smoker",
+      "former_smoker"
+    ]
+  }
+}

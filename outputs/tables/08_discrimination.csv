@@ -1,0 +1,7 @@
+subset,model,n,events,AUC,AUC_low,AUC_high,C_index
+All test (FPG < 7.0),Logistic,63550,1252,0.9011,0.8918,0.9099,0.9186
+All test (FPG < 7.0),Cox,63550,1252,0.8969,0.8875,0.9059,0.9194
+All test (FPG < 7.0),XGBoost,63550,1252,0.9089,0.9007,0.9172,0.9198
+Sensitivity: FPG < 6.1,Logistic,61373,686,0.8473,0.8338,0.861,0.8717
+Sensitivity: FPG < 6.1,Cox,61373,686,0.8398,0.8255,0.8537,0.8724
+Sensitivity: FPG < 6.1,XGBoost,61373,686,0.861,0.8481,0.8731,0.8725

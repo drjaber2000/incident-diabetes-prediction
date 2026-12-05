@@ -1,0 +1,4 @@
+Verification: max |JSON prediction - original prediction|
+  China test Logistic 2.0e-15  Cox 2.7e-15  XGBoost 0.0e+00
+
+Saved models/logistic_3y.json, cox_3y.json, xgboost_model.json, xgboost_recalibration.json

@@ -1,0 +1,23 @@
+  depth 2  eta 0.03  trees   633  CV AUC 0.9161 ± 0.0050  logloss 0.0643  (train AUC 0.9251)  202s
+  depth 2  eta 0.1   trees   281  CV AUC 0.9155 ± 0.0045  logloss 0.0644  (train AUC 0.9273)  111s
+  depth 3  eta 0.03  trees   359  CV AUC 0.9162 ± 0.0048  logloss 0.0642  (train AUC 0.9288)  143s
+  depth 3  eta 0.1   trees   127  CV AUC 0.9152 ± 0.0050  logloss 0.0646  (train AUC 0.9294)  74s
+  depth 4  eta 0.03  trees   268  CV AUC 0.9161 ± 0.0048  logloss 0.0643  (train AUC 0.9343)  121s
+  depth 4  eta 0.1   trees    57  CV AUC 0.9153 ± 0.0048  logloss 0.0647  (train AUC 0.9303)  51s
+  depth 6  eta 0.03  trees   175  CV AUC 0.9154 ± 0.0048  logloss 0.0645  (train AUC 0.9477)  95s
+  depth 6  eta 0.1   trees    43  CV AUC 0.9141 ± 0.0049  logloss 0.0650  (train AUC 0.9438)  59s
+
+Best: depth 3, eta 0.03, 359 trees, CV AUC 0.9162
+
+Per-fold comparison (same folds):
+ fold  logistic_AUC  xgb_AUC  logistic_logloss  xgb_logloss  AUC_gain
+    1        0.9065   0.9177            0.0655       0.0636    0.0112
+    2        0.9154   0.9240            0.0637       0.0625    0.0086
+    3        0.9048   0.9174            0.0655       0.0634    0.0126
+    4        0.9024   0.9114            0.0672       0.0652    0.0089
+    5        0.9011   0.9108            0.0676       0.0665    0.0096
+
+Mean AUC: logistic 0.9061 | XGBoost 0.9162 | gain +0.0102 (XGBoost better in 5/5 folds)
+Mean log-loss (lower = better): logistic 0.0659 | XGBoost 0.0642
+
+Saved outputs/models/xgb_final.json, tables/07_*.csv, figures/07_xgb_importance.png

@@ -1,0 +1,12 @@
+
+Risk stratification (recalibrated logistic model):
+  China test top   5%:   66% of 3-y cases | 3-y risk 15.5% vs 0.44% in the rest (x35)
+  China test top  10%:   79% of 3-y cases | 3-y risk  9.8% vs 0.28% in the rest (x35)
+  China test top  20%:   90% of 3-y cases | 3-y risk  5.7% vs 0.15% in the rest (x39)
+  China test top  30%:   94% of 3-y cases | 3-y risk  4.0% vs 0.10% in the rest (x38)
+  Japan      top   5%:   33% of 3-y cases | 3-y risk  5.3% vs 0.55% in the rest (x10)
+  Japan      top  10%:   57% of 3-y cases | 3-y risk  4.6% vs 0.37% in the rest (x12)
+  Japan      top  20%:   75% of 3-y cases | 3-y risk  3.0% vs 0.24% in the rest (x12)
+  Japan      top  30%:   83% of 3-y cases | 3-y risk  2.2% vs 0.19% in the rest (x12)
+
+Saved models/*.json, tables/11_risk_stratification.csv, figures/11_case_capture_curve.png

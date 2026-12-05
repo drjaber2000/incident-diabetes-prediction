@@ -1,0 +1,37 @@
+3-YEAR PERFORMANCE: locked models (logistic & XGBoost recalibrated to 3 y in China)
+
+  China test (all): n=63,550, known 3-y status 31,587, 3-y events 543, observed 3-y risk (KM) 1.20%
+    Logistic  AUC 0.933 (0.922-0.942)  C 0.925  mean pred 1.19%  O/E 1.01  slope 0.99
+    Cox       AUC 0.934 (0.924-0.944)  C 0.926  mean pred 1.22%  O/E 0.99  slope 1.09
+    XGBoost   AUC 0.930 (0.920-0.940)  C 0.925  mean pred 1.19%  O/E 1.01  slope 0.99
+    XGBoost - Logistic AUC: -0.002 (-0.006 to +0.002)
+
+  China test (FPG < 6.1): n=61,373, known 3-y status 30,424, 3-y events 250, observed 3-y risk (KM) 0.58%
+    Logistic  AUC 0.891 (0.871-0.910)  C 0.878  mean pred 0.67%  O/E 0.87  slope 1.04
+    Cox       AUC 0.894 (0.873-0.913)  C 0.879  mean pred 0.73%  O/E 0.79  slope 1.20
+    XGBoost   AUC 0.884 (0.862-0.904)  C 0.875  mean pred 0.60%  O/E 0.97  slope 1.09
+    XGBoost - Logistic AUC: -0.007 (-0.015 to +0.002)
+
+  Japan (external): n=15,464, known 3-y status 11,099, 3-y events 101, observed 3-y risk (KM) 0.78%
+    Logistic  AUC 0.856 (0.820-0.886)  C 0.852  mean pred 0.83%  O/E 0.95  slope 1.09
+    Cox       AUC 0.800 (0.755-0.841)  C 0.792  mean pred 1.00%  O/E 0.78  slope 0.98
+    XGBoost   AUC 0.865 (0.829-0.895)  C 0.861  mean pred 0.62%  O/E 1.26  slope 1.02
+    XGBoost - Logistic AUC: +0.009 (-0.002 to +0.019)
+
+Japan, highest-risk 10%: predicted vs observed 3-y risk
+    Logistic  4.1% -> 4.6%
+    Cox       4.4% -> 3.5%
+    XGBoost   3.5% -> 4.6%
+
+Japan intercept update (fit on random half A, check on half B):
+    Logistic  delta -0.158 (odds x 0.85)  half B O/E 1.04 -> 1.21
+    Cox       delta -0.360 (odds x 0.70)  half B O/E 0.86 -> 1.22
+    XGBoost   delta +0.138 (odds x 1.15)  half B O/E 1.38 -> 1.20
+
+Japan net benefit per 100:
+    threshold   1%: Logistic  0.40  Cox  0.31  XGBoost  0.39  Treat all -0.22
+    threshold   2%: Logistic  0.25  Cox  0.18  XGBoost  0.26  Treat all -1.24
+    threshold   5%: Logistic  0.07  Cox -0.02  XGBoost  0.06  Treat all -4.44
+    threshold  10%: Logistic  0.02  Cox -0.03  XGBoost  0.03  Treat all -10.24
+
+Saved tables/10_*.csv and figures/10_*.png

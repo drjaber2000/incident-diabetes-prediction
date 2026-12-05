@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or models, please cite it as below."
+title: "Incident diabetes prediction: development in Chinese adults and external validation in Japanese adults"
+authors:
+  - family-names: Abdullah
+    given-names: Jaber
+    affiliation: "Paediatric Intensive Care"
+date-released: 2026-12-05
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/drjaber2000/incident-diabetes-prediction"
+keywords:
+  - diabetes
+  - clinical prediction model
+  - external validation
+  - population health management
+  - TRIPOD+AI

@@ -1,0 +1,4 @@
+﻿,delta_japan,O/E_before_B,O/E_after_B
+Logistic,-0.1579,1.0379,1.2099
+Cox,-0.3604,0.8588,1.219
+XGBoost,0.1379,1.3763,1.2045
