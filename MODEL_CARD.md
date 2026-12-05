@@ -29,6 +29,7 @@ Top 20% of predicted risk holds 90% (China) / 75% (Japan) of 3-year cases.
 - Check-up populations in East Asia; no Middle-Eastern, African, European data. **Saudi performance unknown**: requires local validation and likely recalibration (Saudi incidence is expected to differ).
 - Outcome from fasting glucose/self-report, no OGTT/HbA1c in development → some cases missed (under-ascertainment).
 - 72% of smoking values imputed in development data; site-dependent missingness.
+- **Family history of diabetes is not an input** (not recorded in the validation cohort). In China it was recorded for only 2% and added no discrimination (post-hoc analysis, step 12); it should be re-tested where recorded systematically.
 - Coefficients are **not causal effects** (HDL coefficient ≈ null after adjustment despite protective univariable association).
 - Dominated by FPG: performance falls when FPG range is narrow (AUC ~0.85–0.89 if FPG < 6.1).
 - Japan validation has only 101 three-year events → wide CIs.

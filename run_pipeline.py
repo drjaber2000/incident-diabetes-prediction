@@ -12,7 +12,8 @@ import sys
 ROOT = Path(__file__).resolve().parent
 STEPS = ["00_download_data", "02_load_inspect", "03_define_cohort", "04_eda", "05_split_impute",
          "06_baseline_models", "07_xgboost", "08_evaluate_test", "08b_recalibrate",
-         "08c_export_models", "09_shap", "10_external_validation_japan", "11_risk_stratification"]
+         "08c_export_models", "09_shap", "10_external_validation_japan", "11_risk_stratification",
+         "12_sensitivity_family_history"]
 
 env = {**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONWARNINGS": "ignore"}
 (ROOT / "outputs" / "logs").mkdir(parents=True, exist_ok=True)

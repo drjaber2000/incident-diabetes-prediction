@@ -120,6 +120,12 @@ Data-sharing agreement; ethics/IRB approval or exemption; Personal Data Protecti
 - **Result:** top 10% of predicted risk holds 79% (China) / 57% (Japan) of 3-year cases; top 20% holds **90% / 75%**; people in the top 20% have 12–39× the risk of the rest.
 - **Figure:** `11_case_capture_curve.png`. **Table:** `11_risk_stratification.csv`.
 
+### Step 12. Post-hoc sensitivity: family history (`12_sensitivity_family_history.py`)
+- **Why:** family history of diabetes was excluded from the main model because Japan did not record it (every predictor must exist in both cohorts). The author asked afterwards how much it would add.
+- **What we did:** China only; refitted the logistic model with 13 vs 14 predictors on the same training set; paired-bootstrap comparison of 3-year AUC on the test set.
+- **Result:** recorded in only 2% of people; adjusted OR 2.38 (1.92–2.95), but 3-year AUC 0.933 → 0.932 (no gain). Only 14 of 543 three-year cases had it recorded, and their diagnoses came later.
+- **Lesson:** a strong risk factor adds nothing if it is rarely recorded. Test it again where it is captured systematically (Phase A). Labelled post-hoc (decision 20); released model unchanged.
+
 **Final model:** recalibrated logistic regression — equal discrimination to XGBoost externally, best calibration, fully transparent (13 coefficients).
 
 ---

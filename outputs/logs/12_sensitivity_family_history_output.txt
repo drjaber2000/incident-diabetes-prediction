@@ -1,0 +1,19 @@
+Family history of diabetes (China):
+  train: prevalence 2.0% | diabetes during follow-up 3.9% with vs 1.9% without
+  test: prevalence 2.1% | diabetes during follow-up 4.0% with vs 1.9% without
+
+Adjusted odds ratio for family history: 2.38 (1.92 to 2.95), p = 2.2e-15
+Likelihood-ratio test (training): chi2 = 53.5, p = 2.6e-13
+Unadjusted odds ratio: 2.06
+
+3-year AUC on the China test set (paired bootstrap 95% CI):
+  All test               events  543 | AUC 13 = 0.9327 | AUC 14 = 0.9322 | difference -0.0006 (-0.0010 to -0.0001)
+  FPG < 6.1              events  250 | AUC 13 = 0.8913 | AUC 14 = 0.8905 | difference -0.0009 (-0.0016 to +0.0001)
+
+Full-follow-up test AUC (diabetes at any time): 13 = 0.9011 | 14 = 0.9021 | difference +0.0010
+3-year cases with a recorded family history: 14 of 543
+  family history = 0: 1199 cases, diagnosed within 3 y: 44%
+  family history = 1: 53 cases, diagnosed within 3 y: 26%
+Recorded family history by follow-up length (%): (2, 3]: 1.7, (3, 4]: 2.2, (4, 10]: 2.7
+
+Saved tables/12_family_history_sensitivity.csv

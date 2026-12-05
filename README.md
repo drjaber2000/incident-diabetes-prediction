@@ -25,7 +25,7 @@ Fair benchmark for Japan (which excluded fasting glucose ≥ 6.1 mmol/L): China 
 
 | Path | Contents |
 |---|---|
-| `notebooks/00_…11_*.py` | The full pipeline, one script per step, heavily commented for teaching |
+| `notebooks/00_…12_*.py` | The full pipeline, one script per step, heavily commented for teaching |
 | `notebooks/features.py`, `model_io.py` | Shared feature definitions; safe (JSON-only) model loading and 3-year risk prediction |
 | `run_pipeline.py` | Runs every step in order and logs output |
 | `models/*.json` | Released models: logistic & Cox coefficients, XGBoost (native JSON), recalibration |
