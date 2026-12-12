@@ -2,7 +2,7 @@
 # Audited with pip-audit on 2026-12-05: no known vulnerabilities.
 pandas==3.1.2
 numpy==2.5.5
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 scipy==1.18.1
 statsmodels==0.15.0
 lifelines==0.30.0
